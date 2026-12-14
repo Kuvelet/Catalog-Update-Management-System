@@ -1,4 +1,4 @@
-# Parts Catalog Import Automation
+# Catalog Update Management System
 
 **A Windows application that imports changed automotive parts files, verifies the result of each import and emails the catalog team a summary with the reports attached.**
 
