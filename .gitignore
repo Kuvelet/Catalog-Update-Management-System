@@ -1,0 +1,32 @@
+# Machine configuration and private captures
+Config/*
+.env
+.env.*
+*.lnk
+*.log
+*.zip
+*.partial
+*.tmp
+*.lock
+*.error
+*.part
+*.flip
+*.interchange
+*.json
+!Config/settings.example.json
+Backups/
+Reports/
+Control/
+Runtime/
+logs/
+screenshots/
+
+# Build and interpreter outputs
+.venv/
+__pycache__/
+*.py[cod]
+bin/
+obj/
+.vs/
+*.user
+*.suo
